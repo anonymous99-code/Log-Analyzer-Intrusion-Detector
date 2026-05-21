@@ -1,0 +1,128 @@
+INFO System heartbeat OK 127.0.0.1
+INFO Service check completed 127.0.0.1
+INFO Cache refreshed 127.0.0.1
+
+INFO User login success 192.168.1.3
+SUCCESS Authentication completed 192.168.1.3
+INFO File accessed /home 192.168.1.3
+
+INFO Request /home 192.168.1.15
+SUCCESS Page load /home 192.168.1.15
+INFO Request /dashboard 192.168.1.15
+SUCCESS Data fetched /dashboard 192.168.1.15
+
+FAILED LOGIN 192.168.1.50
+FAILED LOGIN 192.168.1.50
+WARNING Suspicious login pattern 192.168.1.50
+FAILED LOGIN 192.168.1.50
+SUCCESS Temporary login recovery blocked 192.168.1.50
+
+FAILED LOGIN 192.168.1.99
+FAILED LOGIN 192.168.1.99
+FAILED LOGIN 192.168.1.99
+WARNING Threshold exceeded 192.168.1.99
+ALERT Account locked 192.168.1.99
+SUCCESS Admin override applied 192.168.1.99
+
+INFO Request /login 8.8.8.8
+FAILED LOGIN 8.8.8.8
+FAILED LOGIN 8.8.8.8
+WARNING External brute force detected 8.8.8.8
+ALERT IP blacklisted 8.8.8.8
+SUCCESS Block rule applied 8.8.8.8
+
+INFO Request /home 203.0.113.25
+INFO Request /products 203.0.113.25
+SUCCESS Page served 203.0.113.25
+FAILED LOGIN 203.0.113.25
+FAILED LOGIN 203.0.113.25
+WARNING Bot-like scanning activity 203.0.113.25
+
+INFO Request /wp-login.php 203.0.113.50
+SUCCESS Authentication completed 203.0.113.50
+FAILED LOGIN 203.0.113.50
+FAILED LOGIN 203.0.113.50
+WARNING WordPress brute force attempt 203.0.113.50
+ALERT Malicious crawler detected 203.0.113.50
+SUCCESS Firewall rule auto-enabled 203.0.113.50
+
+INFO User login success 192.168.1.20
+SUCCESS Session established 192.168.1.20
+INFO Request /dashboard 192.168.1.20
+SUCCESS Dashboard loaded 192.168.1.20
+
+FAILED LOGIN 10.0.0.8
+FAILED LOGIN 10.0.0.8
+WARNING Internal scan detected 10.0.0.8
+ALERT Network anomaly flagged 10.0.0.8
+SUCCESS Security scan completed 127.0.0.1
+
+SUCCESS Authentication completed 203.0.113.50
+SUCCESS Authentication completed 203.0.113.50
+
+INFO System heartbeat OK 127.0.0.1
+INFO User login success 192.168.1.3
+INFO File accessed /home 192.168.1.3
+
+INFO Request /home 192.168.1.15
+INFO Request /products 192.168.1.15
+INFO Request /dashboard 192.168.1.15
+
+FAILED LOGIN 192.168.1.50
+FAILED LOGIN 192.168.1.50
+WARNING Suspicious login pattern 192.168.1.50
+FAILED LOGIN 192.168.1.50
+FAILED LOGIN 192.168.1.50
+
+WARNING Possible brute force attack 192.168.1.50
+ALERT Rate limit triggered 192.168.1.50
+
+FAILED LOGIN 192.168.1.99
+FAILED LOGIN 192.168.1.99
+FAILED LOGIN 192.168.1.99
+FAILED LOGIN 192.168.1.99
+WARNING Threshold exceeded 192.168.1.99
+ALERT Account temporarily locked 192.168.1.99
+
+INFO User login success 192.168.1.15
+INFO File accessed /settings 192.168.1.15
+INFO Logout success 192.168.1.15
+
+FAILED LOGIN 8.8.8.8
+FAILED LOGIN 8.8.8.8
+FAILED LOGIN 8.8.8.8
+FAILED LOGIN 8.8.8.8
+FAILED LOGIN 8.8.8.8
+WARNING External IP brute force detected 8.8.8.8
+ALERT IP blacklisted 8.8.8.8
+
+INFO Request /home 203.0.113.25
+INFO Request /login 203.0.113.25
+INFO Request /admin 203.0.113.25
+FAILED LOGIN 203.0.113.25
+FAILED LOGIN 203.0.113.25
+WARNING Bot-like scanning activity 203.0.113.25
+
+INFO Request /wp-login.php 203.0.113.50
+INFO Request /xmlrpc.php 203.0.113.50
+INFO Request /wp-admin 203.0.113.50
+FAILED LOGIN 203.0.113.50
+FAILED LOGIN 203.0.113.50
+FAILED LOGIN 203.0.113.50
+WARNING WordPress brute force attempt 203.0.113.50
+ALERT Malicious crawler detected 203.0.113.50
+
+INFO System cleanup task executed 127.0.0.1
+INFO Cache refreshed 127.0.0.1
+INFO Backup completed successfully 127.0.0.1
+
+FAILED LOGIN 10.0.0.8
+FAILED LOGIN 10.0.0.8
+FAILED LOGIN 10.0.0.8
+FAILED LOGIN 10.0.0.8
+WARNING Internal network scan detected 10.0.0.8
+ALERT Suspicious internal activity flagged 10.0.0.8
+
+INFO Request /home 192.168.1.20
+INFO Request /dashboard 192.168.1.20
+INFO Request /reports 192.168.1.20
